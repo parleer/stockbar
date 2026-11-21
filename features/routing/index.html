@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A source per ticker · StockBar</title>
+<meta name="description" content="Choose where each kind of ticker gets its prices, or set a source for one ticker on its own. If a source can&#x27;t answer, StockBar moves on to the next.">
+<link rel="icon" href="../../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../features/" aria-current="page">Features</a>
+      <a href="../../why-light/">Why light</a>
+      <a href="../../compare/">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../features/">Features</a> / A source per ticker</p>
+    <span class="eyebrow">A source per ticker</span>
+    <h1>Each price from the source you trust for it.</h1>
+    <p class="lede">Futures from your broker. Stocks from Massive. Crypto from Yahoo. Pick a main source, then send any kind of ticker, or any single ticker, somewhere else.</p>
+    <span class="speed-note">● Always a price, with automatic fallback</span>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:16 / 9"><img src="../../images/media/routing-hero.jpg" alt="StockBar&#x27;s Routing settings with a primary source, a source per asset class and a live list of where each ticker&#x27;s price comes from" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">By kind of ticker</span>
+        <h2>Set it once for a whole class.</h2>
+        <p class="lede">Choose a primary source, then a source for each kind of ticker. Every new ticker you add follows the rule for its kind.</p>
+        <ul class="checks">
+          <li><strong>Four classes.</strong> Stocks &amp; ETFs, Futures, Indices and Crypto, each with its own picker.</li>
+          <li><strong>Only sources that fit.</strong> Each picker lists just the sources that can quote that kind of ticker.</li>
+          <li><strong>See it live.</strong> “Right now” shows where every ticker in your list is getting its price.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/routing-class-picker.jpg" alt="The Futures picker in StockBar&#x27;s Routing settings, open with its source choices" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">By ticker</span>
+        <h2>One ticker can have its own.</h2>
+        <p class="lede">Right-click any row in the watchlist and pick a Data Source. That ticker uses it first, whatever its class says.</p>
+        <ul class="checks">
+          <li><strong>From the watchlist.</strong> Every row's right-click menu has a Data Source picker.</li>
+          <li><strong>From Settings.</strong> Each ticker has its own source picker in Settings → Watchlist, and you can choose one as you add it.</li>
+          <li><strong>Auto shows the answer.</strong> Left on Auto, the picker tells you which source is in use, like “Auto (Yahoo)”.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/routing-ticker-menu.jpg" alt="The right-click menu on a watchlist row with the Data Source submenu open" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Fallback</span>
+        <h2>If one source can't answer, the next one does.</h2>
+        <p class="lede">StockBar works down a short list for every ticker until it gets a price. Your menu bar keeps updating.</p>
+        <ul class="checks">
+          <li><strong>The ticker's own choice first.</strong> Then the default for its class, then your primary source.</li>
+          <li><strong>Yahoo Finance last.</strong> It quotes almost everything, so every ticker ends up with a price.</li>
+          <li><strong>Covers setup, too.</strong> A source you haven't set up yet is skipped, so you can plan your routing first.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-icon " style="aspect-ratio:4 / 3"><img src="../../images/media/routing-fallback.jpg" alt="A diagram of the fallback order: the ticker&#x27;s own source, its class default, the primary source, then Yahoo Finance" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Make it yours</span>
+      <h2>The settings.</h2>
+      <p class="lede">In Settings → Data Sources → Routing. Per-ticker sources are in Settings → Watchlist and in each row's right-click menu.</p>
+    </div>
+    <div class="settings-list">
+      <div><span><b>Primary source</b><span>The source every ticker uses unless a rule below says otherwise.</span></span><em>Yahoo Finance</em></div>
+      <div><span><b>Stocks &amp; ETFs</b><span>Where stocks and ETFs get their prices.</span></span><em>Primary</em></div>
+      <div><span><b>Futures</b><span>Where futures like NQ=F and ES=F get their prices.</span></span><em>Primary</em></div>
+      <div><span><b>Indices</b><span>Where indices like ^GSPC and ^VIX get their prices.</span></span><em>Primary</em></div>
+      <div><span><b>Crypto</b><span>Where crypto like BTC-USD gets its prices.</span></span><em>Primary</em></div>
+      <div><span><b>Data Source</b><span>A source for one ticker, from its right-click menu or in Settings → Watchlist.</span></span><em>Auto</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Do I have to set up routing?</summary><p>No. Out of the box everything comes from Yahoo Finance. Routing is there when you add a second source and want to choose what goes where.</p></details>
+      <details><summary>What does “Primary (Massive)” mean?</summary><p>That class follows your primary source, which is Massive here. Change the primary source and those classes follow it.</p></details>
+      <details><summary>How do I check where a price is coming from?</summary><p>Look at “Right now” in the Routing settings, or hover the ticker in the menu bar. Both name the source.</p></details>
+      <details><summary>Does routing slow anything down?</summary><p>No. StockBar sorts your tickers by source and fetches each group together, on the same schedule as always.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../../features/data-sources/"><small>← Previous</small>Data sources</a>
+      <a href="../../features/interactive-brokers/"><small>Next →</small>Interactive Brokers</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="../../features/menu-bar/">Menu bar tickers</a>
+        <a href="../../features/styles/">Display styles</a>
+        <a href="../../features/colors/">Colors</a>
+        <a href="../../features/updated/">Freshness</a>
+        <a href="../../features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="../../features/hover/">Hover summary</a>
+        <a href="../../features/watchlist/">Watchlist</a>
+        <a href="../../features/charts/">Charts</a>
+        <a href="../../features/apple-stocks/">Apple Stocks sync</a>
+        <a href="../../features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="../../features/data-sources/">Data sources</a>
+        <a href="../../features/routing/">A source per ticker</a>
+        <a href="../../features/interactive-brokers/">Interactive Brokers</a>
+        <a href="../../features/efficiency/">Light on your Mac</a>
+        <a href="../../features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="../../features/">All features</a>
+        <a href="../../why-light/">Why light</a>
+        <a href="../../compare/">Compare</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

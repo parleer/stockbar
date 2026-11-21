@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockBar vs TickerBar · StockBar</title>
+<meta name="description" content="TickerBar is a clean, free ticker that shows one stock at a time. StockBar is a free menu bar ticker that shows all your prices side by side, with how fresh each one is.">
+<link rel="icon" href="../../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../features/">Features</a>
+      <a href="../../why-light/">Why light</a>
+      <a href="../../compare/" aria-current="page">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../compare/">Compare</a> / StockBar vs TickerBar</p>
+    <span class="eyebrow">StockBar vs TickerBar</span>
+    <h1>A free TickerBar alternative that shows them all at once.</h1>
+    <p class="lede">TickerBar is a tidy ticker with a lovely compact two-line mode, alerts and a desktop widget. StockBar puts all your tickers side by side, each with its own style, and tells you how fresh every price is.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="callout-box">
+      <h3>Quick answer</h3>
+      <p><strong>Choose TickerBar if</strong> you like one clean ticker that rotates through your list, with price alerts and a widget. <strong>Choose StockBar if</strong> you want every price in view at once, with futures, crypto and currencies, and the source of your choice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Feature by feature</span>
+      <h2>Both free. Both made for the menu bar.</h2>
+      <p class="lede">Both apps are free, signed and notarized. Here's how the rest compares.</p>
+    </div>
+    <div class="table-scroll">
+      <table class="cmp">
+        <thead><tr><th scope="col"></th><th scope="col" class="us">StockBar</th><th scope="col">TickerBar</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Price</th><td class="us"><span class="yes">Free</span></td><td>Free<small>MIT license, no paid tier</small></td></tr>
+          <tr><th scope="row">Where to get it</th><td class="us">Direct download<small>Signed and notarized by Apple</small></td><td>GitHub, Homebrew or its website<small>Signed and notarized</small></td></tr>
+          <tr><th scope="row">In the menu bar</th><td class="us"><span class="yes">Any number of tickers</span><small>Side by side</small></td><td>One at a time<small>Pinned, or rotating and skipping closed markets</small></td></tr>
+          <tr><th scope="row">Two-line layout</th><td class="us"><span class="yes">Yes</span></td><td><span class="yes">Yes</span><small>Compact two-line mode</small></td></tr>
+          <tr><th scope="row">Label</th><td class="us"><span class="yes">Symbol, nickname or hidden</span></td><td><span class="yes">Yes</span><small>Custom display names</small></td></tr>
+          <tr><th scope="row">Day chart in the menu bar</th><td class="us"><span class="yes">Yes</span></td><td>—</td></tr>
+          <tr><th scope="row">Your own colors</th><td class="us"><span class="yes">Yes</span><small>Per element, plus background</small></td><td><span class="part">Partly</span><small>Solid dropdown background; the arrow uses system green and red</small></td></tr>
+          <tr><th scope="row">Pre-market and after hours</th><td class="us"><span class="yes">Yes</span><small>Kept overnight and on weekends</small></td><td><span class="yes">Yes</span><small>Plus overnight, when Yahoo provides them</small></td></tr>
+          <tr><th scope="row">Shows how fresh each price is</th><td class="us"><span class="yes">Yes</span><small>Time since update in the menu bar, and the source on hover</small></td><td><span class="part">Partly</span><small>Clock time of the last update, in the dropdown (reading)</small></td></tr>
+          <tr><th scope="row">Charts</th><td class="us"><span class="yes">1D, 5D, 1M, 6M, 1Y, 5Y</span><small>With a crosshair</small></td><td><span class="yes">Intraday</span><small>Sparklines and an intraday chart</small></td></tr>
+          <tr><th scope="row">Futures</th><td class="us"><span class="yes">Yes</span></td><td>—</td></tr>
+          <tr><th scope="row">Crypto</th><td class="us"><span class="yes">Yes</span></td><td>—</td></tr>
+          <tr><th scope="row">Currencies</th><td class="us"><span class="yes">Yes</span></td><td><span class="no">No</span><small>FX converts holdings to a base currency</small></td></tr>
+          <tr><th scope="row">Data sources</th><td class="us"><span class="yes">Yahoo, your own key, or IBKR</span><small>Massive, Alpaca, Finnhub or Interactive Brokers, per ticker</small></td><td>Yahoo Finance</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="draft-only">Sources: the TickerBar README, tickerbar.terrifiedbug.com, and TickerBar's source (StockService.swift for chart range, SettingsView.swift and MenuBarLabel.swift for colors, WatchlistView.swift for the last-update time), checked 7 Nov 2026. Rows marked (reading) are our interpretation, not a sourced fact: "Partly" for freshness, since TickerBar shows a clock time rather than a time-since counter.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Why people switch</span>
+      <h2>See everything without waiting for it.</h2>
+      <p class="lede">The things people reach for StockBar to do.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h3>All at once</h3><p>Pin as many tickers as you like. They sit side by side, so you never wait for the one you want.</p></div>
+      <div class="card"><h3>Styled per ticker</h3><p>A day chart on one, bid and ask on another, just the % change on a third.</p></div>
+      <div class="card"><h3>Colors that read</h3><p>Pick the color of each element and the background, or let it follow your menu bar.</p></div>
+      <div class="card"><h3>The age of every price</h3><p>“4s”, “2m” or “1h”, right beside the price. Hover for the source.</p></div>
+      <div class="card"><h3>More markets</h3><p>Futures, indices, crypto and currencies, right beside your stocks.</p></div>
+      <div class="card"><h3>Longer charts</h3><p>From one day to five years in the dropdown, with a crosshair for the exact price.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">The menu bar</span>
+        <h2>Every ticker, in its place.</h2>
+        <p class="lede">Your tickers sit side by side and stay put. Each one can show exactly what you want, in the colors you choose.</p>
+        <ul class="checks">
+          <li><strong>Pick the parts.</strong> Day chart, price, arrow, change, % change, bid/ask and time since update.</li>
+          <li><strong>A style per ticker.</strong> Set a default, then change any ticker on its own.</li>
+          <li><strong>Per-element colors.</strong> Choose a color for each part, and a background behind it.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/compare-tickerbar-styles.jpg" alt="StockBar&#x27;s menu bar settings with a live preview of three differently styled tickers" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Freshness</span>
+        <h2>Know how old the price is.</h2>
+        <p class="lede">Turn on “Updated” and every ticker shows the time since its last update. It counts up live, so you can tell at a glance whether to trust it.</p>
+        <ul class="checks">
+          <li><strong>Short and live.</strong> 4s, 12m, 3h, counting up between refreshes.</li>
+          <li><strong>The source, by name.</strong> Hover for “Updated 4s ago via Massive”.</li>
+          <li><strong>A backup source.</strong> If your chosen source can't quote a ticker, StockBar asks Yahoo Finance.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/compare-tickerbar-freshness.jpg" alt="StockBar tickers with small update ages beside each price, and a hover summary naming the source" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Credit where it's due</span>
+      <h2>Who TickerBar suits.</h2>
+      <p class="lede">TickerBar does a lot in a small space. Here's who it fits best.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h3>Fans of one clean ticker</h3><p>Pin one stock or rotate through your list, with a compact two-line option and adjustable text size.</p></div>
+      <div class="card"><h3>Privacy-minded watchers</h3><p>Private display names hide your real symbols in the menu bar, and rotation skips markets that are closed.</p></div>
+      <div class="card"><h3>Widget and alert lovers</h3><p>Price alerts, holdings, and a desktop widget in small and medium sizes, all free.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>How do I move my TickerBar list over?</summary><p>Type each symbol into the field at the bottom of StockBar's watchlist and press Return. If your list lives in Apple Stocks too, import it from there in one click.</p></details>
+      <details><summary>What does StockBar cost?</summary><p>Nothing. It's free, with no account and no key. Free prices come from Yahoo Finance.</p></details>
+      <details><summary>Can StockBar use my Apple Stocks watchlist?</summary><p>Yes. Import it from Settings, and turn on “Watch Apple Stocks” to keep the two in step.</p></details>
+      <details><summary>Can I give a ticker a private name?</summary><p>Yes. Give any ticker a nickname, or hide the label and show just the price.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <nav class="pager" aria-label="More comparisons">
+      <a href="../../compare/stockdock/"><small>← Previous</small>StockBar vs StockDock</a>
+      <a href="../../compare/stockmonitor/"><small>Next →</small>StockBar vs StockMonitor</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="../../features/menu-bar/">Menu bar tickers</a>
+        <a href="../../features/styles/">Display styles</a>
+        <a href="../../features/colors/">Colors</a>
+        <a href="../../features/updated/">Freshness</a>
+        <a href="../../features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="../../features/hover/">Hover summary</a>
+        <a href="../../features/watchlist/">Watchlist</a>
+        <a href="../../features/charts/">Charts</a>
+        <a href="../../features/apple-stocks/">Apple Stocks sync</a>
+        <a href="../../features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="../../features/data-sources/">Data sources</a>
+        <a href="../../features/routing/">A source per ticker</a>
+        <a href="../../features/interactive-brokers/">Interactive Brokers</a>
+        <a href="../../features/efficiency/">Light on your Mac</a>
+        <a href="../../features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="../../features/">All features</a>
+        <a href="../../why-light/">Why light</a>
+        <a href="../../compare/">Compare</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light on your Mac · StockBar</title>
+<meta name="description" content="StockBar refreshes only what you can see, rests when you can&#x27;t, and slows right down when the market&#x27;s closed. Settings › About shows exactly what it uses.">
+<link rel="icon" href="../../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../features/" aria-current="page">Features</a>
+      <a href="../../why-light/">Why light</a>
+      <a href="../../compare/">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../features/">Features</a> / Light on your Mac</p>
+    <span class="eyebrow">Light on your Mac</span>
+    <h1>Always current. Barely there.</h1>
+    <p class="lede">StockBar keeps the prices you can see up to date and lets everything else rest. Your battery, your fans and your network won't notice it.</p>
+    <span class="speed-note">● About 240 bytes per ticker, per refresh</span>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:16 / 9"><img src="../../images/media/efficiency-hero.jpg" alt="StockBar&#x27;s About settings showing live memory, network use and the timeline cache" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Only what you see</span>
+        <h2>The menu bar stays live. The rest waits its turn.</h2>
+        <p class="lede">While the watchlist is closed, only your menu bar tickers refresh at full speed. Open the watchlist and everything catches up at once.</p>
+        <ul class="checks">
+          <li><strong>Menu bar first.</strong> Pinned tickers refresh every 15 seconds by default. The others refresh every 5 minutes in the background.</li>
+          <li><strong>Instant when you look.</strong> Open the watchlist and every row updates, then refreshes every 5 seconds while it's open.</li>
+          <li><strong>One request, not twenty.</strong> Everything that's due is fetched together in one small batch.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-icon " style="aspect-ratio:4 / 3"><img src="../../images/media/efficiency-visible.jpg" alt="A diagram showing menu bar tickers refreshing every 15 seconds and other watchlist tickers every 5 minutes" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Rests when you do</span>
+        <h2>Away from your Mac? StockBar takes a break.</h2>
+        <p class="lede">When nobody can see the prices, StockBar stops fetching them. The moment you're back, it picks up where it left off.</p>
+        <ul class="checks">
+          <li><strong>Pauses on its own.</strong> Display sleep, screen lock, system sleep, switching users and losing the network all pause updates.</li>
+          <li><strong>Low Power Mode aware.</strong> It refreshes half as often, so your battery goes further.</li>
+          <li><strong>Calm when the market's closed.</strong> It checks every 15 minutes instead of every 15 seconds, and wakes right at the open.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/efficiency-energy.jpg" alt="The Energy and Updates sections of StockBar&#x27;s General settings" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Small by design</span>
+        <h2>Tiny downloads. A tiny cache.</h2>
+        <p class="lede">Each live refresh is about 240 bytes per ticker. Charts are kept in a compact cache, so they open instantly without fetching the whole day again.</p>
+        <ul class="checks">
+          <li><strong>Fetched once, then extended.</strong> The day chart loads once and grows from live prices after that.</li>
+          <li><strong>8 bytes a point.</strong> One point a minute, in one small file per ticker.</li>
+          <li><strong>See it for yourself.</strong> Settings › About shows live memory, request count and bytes downloaded since launch.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-icon " style="aspect-ratio:4 / 3"><img src="../../images/media/efficiency-cache.jpg" alt="A diagram of one chart point in StockBar&#x27;s cache: a 4-byte time and a 4-byte price" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Make it yours</span>
+      <h2>The settings.</h2>
+      <p class="lede">In Settings → General. Live numbers are in Settings → About.</p>
+    </div>
+    <div class="settings-list">
+      <div><span><b>Refresh every</b><span>How often menu bar tickers update while the market is open. 5 seconds to 5 minutes.</span></span><em>15 seconds</em></div>
+      <div><span><b>While markets are closed</b><span>How often to check when the market is shut. 5 minutes to 1 hour.</span></span><em>15 minutes</em></div>
+      <div><span><b>Refresh every 5 seconds while the watchlist is open</b><span>Faster updates while you're looking at the whole list.</span></span><em>On</em></div>
+      <div><span><b>Only update menu bar tickers while the watchlist is closed</b><span>Other tickers refresh every 5 minutes, and instantly when you open the watchlist.</span></span><em>On</em></div>
+      <div><span><b>Pause while the display is asleep or the screen is locked</b><span>Stop fetching when nobody can see the prices.</span></span><em>On</em></div>
+      <div><span><b>Refresh half as often in Low Power Mode</b><span>Stretch your battery when your Mac asks for it.</span></span><em>On</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Will StockBar drain my battery?</summary><p>No. It fetches only what's on screen, pauses when you're away, and slows down in Low Power Mode.</p></details>
+      <details><summary>How much data does it use?</summary><p>About 240 bytes per ticker on each refresh. Settings › About shows the exact count of requests and bytes since launch, plus an hourly estimate.</p></details>
+      <details><summary>What happens when the market closes?</summary><p>StockBar checks every 15 minutes instead of every 15 seconds, and wakes right at the next open. Change it under “While markets are closed”.</p></details>
+      <details><summary>Do prices catch up after my Mac wakes?</summary><p>Yes. As soon as the screen is back on and the network is up, StockBar refreshes what's due straight away.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../../features/interactive-brokers/"><small>← Previous</small>Interactive Brokers</a>
+      <a href="../../features/updates/"><small>Next →</small>Updates</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="../../features/menu-bar/">Menu bar tickers</a>
+        <a href="../../features/styles/">Display styles</a>
+        <a href="../../features/colors/">Colors</a>
+        <a href="../../features/updated/">Freshness</a>
+        <a href="../../features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="../../features/hover/">Hover summary</a>
+        <a href="../../features/watchlist/">Watchlist</a>
+        <a href="../../features/charts/">Charts</a>
+        <a href="../../features/apple-stocks/">Apple Stocks sync</a>
+        <a href="../../features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="../../features/data-sources/">Data sources</a>
+        <a href="../../features/routing/">A source per ticker</a>
+        <a href="../../features/interactive-brokers/">Interactive Brokers</a>
+        <a href="../../features/efficiency/">Light on your Mac</a>
+        <a href="../../features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="../../features/">All features</a>
+        <a href="../../why-light/">Why light</a>
+        <a href="../../compare/">Compare</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>
