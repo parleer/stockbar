@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Brokers · StockBar</title>
+<meta name="description" content="Put real-time prices from your own Interactive Brokers account in the menu bar. StockBar connects directly, with no Trader Workstation or gateway to keep running, and it&#x27;s read only.">
+<link rel="icon" href="../../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../features/" aria-current="page">Features</a>
+      <a href="../../why-light/">Lean</a>
+      <a href="../../compare/">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../features/">Features</a> / Interactive Brokers</p>
+    <span class="eyebrow">Interactive Brokers</span>
+    <h1>Your IBKR prices, right in the menu bar.</h1>
+    <p class="lede">StockBar connects straight to your Interactive Brokers account. Nothing else to open, nothing to keep running. Just your real-time prices, always in view.</p>
+    <span class="speed-note">● Read only. It never places a trade.</span>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:16 / 9"><img src="../../images/media/interactive-brokers-hero.jpg" alt="NQ futures and stocks in the menu bar, with the hover summary showing a price via Interactive Brokers" loading="lazy"></figure></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">A direct line</span>
+        <h2>No gateway. No Trader Workstation.</h2>
+        <p class="lede">StockBar talks to IBKR's Web API itself, using IBKR's own self-service OAuth. You set it up once and it simply works.</p>
+        <ul class="checks">
+          <li><strong>Nothing else running.</strong> No Trader Workstation, no Client Portal Gateway, no browser tab to keep signed in.</li>
+          <li><strong>Your account, your data.</strong> Real-time prices come straight from the market data subscriptions on your account.</li>
+          <li><strong>Read only.</strong> StockBar asks for prices and nothing else. It never places, changes or cancels an order.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/interactive-brokers-setup.jpg" alt="The Interactive Brokers setup steps in StockBar&#x27;s Data Sources settings" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Setup</span>
+        <h2>Three steps, and your keys never leave your Mac.</h2>
+        <p class="lede">StockBar makes the keys for you, right on your Mac. You upload the public half to IBKR and paste back what it gives you.</p>
+        <ul class="checks">
+          <li><strong>Generate Keys.</strong> One click creates your keys and saves the three public files to upload. They hold no secrets.</li>
+          <li><strong>Register with IBKR.</strong> Upload the files in IBKR's self-service OAuth portal and generate an access token.</li>
+          <li><strong>Paste and test.</strong> Enter the consumer key, access token and secret, then click Test Connection.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/interactive-brokers-keys.jpg" alt="A Finder window showing the three public key files StockBar saved for upload to IBKR" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Futures, handled</span>
+        <h2>Type NQ=F. StockBar finds the right contract.</h2>
+        <p class="lede">Add futures the easy way and StockBar picks the front contract for you. When it's time to roll, it rolls.</p>
+        <ul class="checks">
+          <li><strong>Stocks, ETFs and futures.</strong> All from your IBKR account, with bid and ask and intraday charts.</li>
+          <li><strong>Rolled automatically.</strong> StockBar moves to the next contract 8 days before the last trading day.</li>
+          <li><strong>The rest, filled in.</strong> Indices and crypto come from Yahoo Finance in the same menu bar.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/interactive-brokers-chart.jpg" alt="An expanded NQ row in StockBar&#x27;s watchlist with a day chart from Interactive Brokers" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Make it yours</span>
+      <h2>The settings.</h2>
+      <p class="lede">In Settings → Data Sources → Interactive Brokers.</p>
+    </div>
+    <div class="settings-list">
+      <div><span><b>Generate Keys</b><span>Create your signing and encryption keys on this Mac and save them to your keychain. Or choose Import Existing Keys….</span></span><em>One click</em></div>
+      <div><span><b>Save Files to Upload…</b><span>Save the three public files IBKR asks for.</span></span><em>One click</em></div>
+      <div><span><b>Consumer key</b><span>The nine-character key from IBKR's OAuth portal.</span></span><em>Your key</em></div>
+      <div><span><b>Access token</b><span>From IBKR's OAuth portal.</span></span><em>Your key</em></div>
+      <div><span><b>Access token secret</b><span>From IBKR's OAuth portal, saved in your login keychain.</span></span><em>Your key</em></div>
+      <div><span><b>Use as Primary Source</b><span>Send every ticker to IBKR first. Or pick it just for Futures under Routing.</span></span><em>One click</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Can StockBar trade on my account?</summary><p>No. StockBar only asks IBKR for prices and charts. It never places, changes or cancels an order.</p></details>
+      <details><summary>Do I need Trader Workstation or the Client Portal Gateway running?</summary><p>No. StockBar connects to IBKR directly. Close everything else and your prices keep updating.</p></details>
+      <details><summary>Where are my keys kept?</summary><p>StockBar creates them on your Mac and keeps them in the macOS login keychain. Only the public files go to IBKR.</p></details>
+      <details><summary>Can I use IBKR just for futures?</summary><p>Yes. In Settings → Data Sources → Routing, set Futures to Interactive Brokers and leave everything else as it is. <a href="../../features/routing/">See routing →</a></p></details>
+      <details><summary>Already have keys from IBKR's openssl steps?</summary><p>Choose Import Existing Keys… and pick the folder with private_signature.pem, private_encryption.pem and dhparam.pem. StockBar moves them into your keychain.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../../features/routing/"><small>← Previous</small>A source per ticker</a>
+      <a href="../../features/efficiency/"><small>Next →</small>Light on your Mac</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="../../features/menu-bar/">Menu bar tickers</a>
+        <a href="../../features/styles/">Display styles</a>
+        <a href="../../features/colors/">Colors</a>
+        <a href="../../features/updated/">Freshness</a>
+        <a href="../../features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="../../features/hover/">Hover summary</a>
+        <a href="../../features/watchlist/">Watchlist</a>
+        <a href="../../features/charts/">Charts</a>
+        <a href="../../features/apple-stocks/">Apple Stocks sync</a>
+        <a href="../../features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="../../features/data-sources/">Data sources</a>
+        <a href="../../features/routing/">A source per ticker</a>
+        <a href="../../features/interactive-brokers/">Interactive Brokers</a>
+        <a href="../../features/efficiency/">Light on your Mac</a>
+        <a href="../../features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="../../features/">All features</a>
+        <a href="../../why-light/">Lean</a>
+        <a href="../../compare/">Compare</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freshness · StockBar</title>
+<meta name="description" content="StockBar can show how old every price is, right in the menu bar, and the hover summary names the source. You always know whether the number is current.">
+<link rel="icon" href="../../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../features/" aria-current="page">Features</a>
+      <a href="../../why-light/">Lean</a>
+      <a href="../../compare/">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../features/">Features</a> / Freshness</p>
+    <span class="eyebrow">Freshness</span>
+    <h1>Know exactly how fresh it is.</h1>
+    <p class="lede">A small “4s” beside the price tells you it was updated four seconds ago. When it says “2m” or “1h”, you know that too. No guessing whether the number is stale.</p>
+    <span class="speed-note">● Counts up live, every second</span>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="media-wrap"><figure class="media kind-video " style="aspect-ratio:16 / 9"><img src="../../images/media/updated-hero.jpg" alt="The Updated readout beside a price in the menu bar counting up, then resetting when a new price arrives" loading="lazy"><span class="play" aria-hidden="true">▶</span></figure></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2>One more thing your ticker can show.</h2>
+        <p class="lede">“Updated” is an element, like price or % change. Turn it on and every pinned ticker shows the time since its last update.</p>
+        <ul class="checks">
+          <li><strong>Seconds, then minutes.</strong> It reads 4s, 12m, 3h or 2d, so it stays short in a crowded menu bar.</li>
+          <li><strong>Live.</strong> The counter ticks every second for the first minute, then every minute after that.</li>
+          <li><strong>Placed where you want it.</strong> Drag it anywhere in the order, like every other element.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/updated-elements.jpg" alt="StockBar&#x27;s Menu Bar settings with the Updated element turned on among the element chips" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">The details on hover</span>
+        <h2>Where it came from, and when.</h2>
+        <p class="lede">Hover any ticker and the summary includes one line that says it all: “Updated 4s ago via Massive.” The age and the source, together.</p>
+        <ul class="checks">
+          <li><strong>The source, by name.</strong> Yahoo Finance, Massive, Alpaca, Finnhub or Interactive Brokers.</li>
+          <li><strong>Even with the readout off.</strong> The hover summary always shows it, so you can keep your menu bar minimal.</li>
+          <li><strong>After hours included.</strong> Evening prices are marked “After hours”, right under the day's close.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/updated-hover.jpg" alt="The hover summary for a ticker, including &#x27;Updated 4s ago via Massive&#x27;" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">When something's off</span>
+        <h2>You'll see it before it matters.</h2>
+        <p class="lede">If your Mac goes offline or a source stops answering, the ticker dims. The price is still there, and you can tell at a glance it isn't live.</p>
+        <ul class="checks">
+          <li><strong>Dimmed, not hidden.</strong> You keep the last price, clearly marked as not current.</li>
+          <li><strong>Back by itself.</strong> When the connection returns, prices refresh and the ticker brightens.</li>
+          <li><strong>A backup source.</strong> If your chosen source can't quote a ticker, StockBar asks Yahoo Finance instead.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/updated-stale.jpg" alt="Two menu bar strips side by side: one bright and live, one dimmed while offline" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Make it yours</span>
+      <h2>The settings.</h2>
+      <p class="lede">In Settings → Menu Bar, or right-click the menu bar item for a quick toggle.</p>
+    </div>
+    <div class="settings-list">
+      <div><span><b>Updated</b><span>Show the time since the last update beside each pinned ticker.</span></span><em>Off</em></div>
+      <div><span><b>Show Time Since Update</b><span>The same switch, in the right-click menu.</span></span><em>Off</em></div>
+      <div><span><b>Refresh every</b><span>How often menu bar tickers update while the market is open. 5 seconds to 5 minutes.</span></span><em>15 seconds</em></div>
+      <div><span><b>While markets are closed</b><span>How often to check when the market is shut. 5 minutes to 1 hour.</span></span><em>15 minutes</em></div>
+      <div><span><b>Per-ticker style</b><span>Show the readout on one ticker and not the others.</span></span><em>Default</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Does the counter make StockBar work harder?</summary><p>No. It's a tiny redraw of text that's already on screen, once a second for the first minute and once a minute after that. It doesn't fetch anything.</p></details>
+      <details><summary>Why does it say 15m when the market is closed?</summary><p>Because nothing new is trading, StockBar checks less often while the market is shut. The readout tells you exactly when it last checked. Change it under “While markets are closed”.</p></details>
+      <details><summary>What does a dimmed ticker mean?</summary><p>StockBar couldn't get a fresh price, usually because your Mac is offline. It keeps showing the last price, dimmed, until it can update again.</p></details>
+      <details><summary>Can I see the age without putting it in the menu bar?</summary><p>Yes. Hover any ticker. The summary always says when it was updated and where the price came from.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../../features/colors/"><small>← Previous</small>Colors that read</a>
+      <a href="../../features/extended-hours/"><small>Next →</small>After hours</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="../../features/menu-bar/">Menu bar tickers</a>
+        <a href="../../features/styles/">Display styles</a>
+        <a href="../../features/colors/">Colors</a>
+        <a href="../../features/updated/">Freshness</a>
+        <a href="../../features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="../../features/hover/">Hover summary</a>
+        <a href="../../features/watchlist/">Watchlist</a>
+        <a href="../../features/charts/">Charts</a>
+        <a href="../../features/apple-stocks/">Apple Stocks sync</a>
+        <a href="../../features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="../../features/data-sources/">Data sources</a>
+        <a href="../../features/routing/">A source per ticker</a>
+        <a href="../../features/interactive-brokers/">Interactive Brokers</a>
+        <a href="../../features/efficiency/">Light on your Mac</a>
+        <a href="../../features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="../../features/">All features</a>
+        <a href="../../why-light/">Lean</a>
+        <a href="../../compare/">Compare</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

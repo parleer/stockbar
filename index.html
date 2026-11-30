@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockBar · Every price, at a glance</title>
+<meta name="description" content="StockBar puts the stocks, futures and crypto you watch right in your Mac&#x27;s menu bar, with after-hours prices and a clear sign of how fresh each one is. Free, no account.">
+<link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="">
+      <img src="images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="features/">Features</a>
+      <a href="why-light/">Lean</a>
+      <a href="compare/">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Stock prices for the Mac menu bar</span>
+    <h1>Every price, at a <em>glance</em>.</h1>
+    <p class="lede">StockBar keeps the prices you care about in your menu bar, live and after hours. Look up, see the number, get back to work.</p>
+    <div class="btn-row">
+      <a class="btn" href="#get">Download free for Mac</a>
+      <a class="btn btn-ghost" href="features/">See what it does</a>
+    </div>
+    <ul class="trust">
+      <li>Free</li>
+      <li>No account or key</li>
+      <li>After-hours prices</li>
+      <li>Barely touches your battery</li>
+    </ul>
+
+    <div class="hero-demo">
+      <div class="mb-demo" data-demo aria-label="A Mac menu bar showing StockBar tickers for NQ futures, TQQQ and Apple, with the watchlist open below">
+        <div class="mb-bar">
+          <span class="mb-app">Xcode</span>
+          <span class="mb-menus"><span>File</span><span>Edit</span><span>View</span><span>Product</span><span>Window</span></span>
+          <div class="mb-right">
+            <div class="mb-strip">
+              <span class="tk" data-tk="21482.25,21392.50,2,0.25" data-sym="NQ"><b>NQ</b><span class="px">21,482.25</span><span class="pc up">+0.42%</span></span>
+              <span class="tk" data-tk="51.10,50.47,2,0.01" data-sym="TQQQ"><b>TQQQ</b><span class="px">51.10</span><span class="pc up">+1.25%</span></span>
+              <span class="tk" data-tk="227.48,229.02,2,0.01" data-sym="AAPL"><b>AAPL</b><span class="px">227.48</span><span class="pc down">−0.67%</span><span class="age" data-age>4s</span></span>
+            </div>
+            <span class="mb-sys"><span>⌁</span><span>Fri 7:42 PM</span></span>
+          </div>
+        </div>
+
+        <div class="mb-tip" aria-hidden="true">
+          <b>AAPL</b> · Apple Inc.
+          <div class="row"><span>229.02</span><span>+1.12 (+0.49%)</span></div>
+          <div class="row"><span>After hours:</span><span>227.48 −0.67%</span></div>
+          <div class="row"><span>Updated 4s ago via Yahoo</span></div>
+          <div class="row"><span>Bid 227.45 · Ask 227.50</span></div>
+          <div class="row"><span>Day 226.10 – 230.44 · Vol 41.2M</span></div>
+          <div class="src">After hours · 7:42 PM · Yahoo Finance</div>
+        </div>
+
+        <div class="mb-panel" aria-hidden="true">
+          <div class="wl-row wl-open" data-row="NQ"><span><span class="sym">NQ=F</span><span class="nm">Nasdaq 100 futures</span></span><svg data-spark="11,0.06"></svg><span class="wl-px">21,482.25</span><span class="wl-ch up">+0.42%</span></div>
+          <div class="wl-chart">
+            <div class="wl-ranges"><span class="on">1D</span><span>5D</span><span>1M</span><span>6M</span><span>1Y</span><span>5Y</span></div>
+            <svg data-spark="11,0.06" data-big></svg>
+            <div class="wl-stats"><span>Open<b>21,401.00</b></span><span>High<b>21,519.75</b></span><span>Low<b>21,355.50</b></span></div>
+          </div>
+          <div class="wl-row" data-row="TQQQ"><span><span class="sym">TQQQ</span><span class="nm">ProShares UltraPro QQQ</span></span><svg data-spark="23,0.05"></svg><span class="wl-px">51.10</span><span class="wl-ch up">+1.25%</span></div>
+          <div class="wl-row" data-row="AAPL"><span><span class="sym">AAPL</span><span class="nm">Apple</span></span><svg data-spark="7,-0.05"></svg><span class="wl-px">227.48</span><span class="wl-ch down">−0.67%</span></div>
+          <div class="wl-row"><span><span class="sym">NVDA</span><span class="nm">NVIDIA</span></span><svg data-spark="91,0.04"></svg><span class="wl-px">141.62</span><span class="wl-ch up">+2.08%</span></div>
+          <div class="wl-row"><span><span class="sym">BTC-USD</span><span class="nm">Bitcoin</span></span><svg data-spark="5,-0.03"></svg><span class="wl-px">68,240.10</span><span class="wl-ch down">−0.91%</span></div>
+          <div class="wl-add">Add a symbol…</div>
+        </div>
+
+        <p class="mb-note">Prices tick, flash when they move, and the little “4s” counts up between refreshes. Illustration with sample prices.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap center">
+    <h2>Works with what you already watch.</h2>
+    <p class="lede">Stocks, ETFs, futures, indices, crypto and currencies, from free data or the source you already pay for.</p>
+    <div class="apps">
+      <span>AAPL</span><span>NVDA</span><span>TQQQ</span><span>SPY</span><span>NQ=F · Nasdaq futures</span><span>ES=F · S&amp;P futures</span><span>GC=F · Gold</span><span>CL=F · Oil</span><span>^GSPC · S&amp;P 500</span><span>^VIX</span><span>BTC-USD</span><span>ETH-USD</span><span>EURUSD=X</span>
+      </div>
+    <div class="apps">
+      <span>Yahoo Finance</span><span>Massive</span><span>Alpaca</span><span>Finnhub</span><span>Interactive Brokers</span><span>Apple Stocks</span>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">How it works</span>
+      <h2>Set up in under a minute.</h2>
+    </div>
+    <ol class="steps s4">
+      <li><h3>Open it</h3><p>Download, drag to Applications, open. There's nothing to sign up for.</p></li>
+      <li><h3>Add your tickers</h3><p>Type a symbol, or bring your whole Apple Stocks list over in one click.</p></li>
+      <li><h3>Pin a few</h3><p>Tap the pin on any row and that ticker moves into your menu bar.</p></li>
+      <li><h3>Glance</h3><p>The price is there whenever you look up. Click for charts and the rest of your list.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">A glance you can trust</span>
+        <h2>Know the number is right <em>now</em>.</h2>
+        <p class="lede">A price is only useful if you know when it's from. StockBar tells you, every time, without you having to ask.</p>
+        <ul class="checks">
+          <li><strong>Always says how fresh.</strong> Turn on “Updated” and every ticker shows its age: 4s, 2m, 1h.</li>
+          <li><strong>After hours, included.</strong> Evening and pre-market moves show up as they happen, and stay overnight.</li>
+          <li><strong>Names its source.</strong> Hover any ticker to see where the price came from and when.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="images/media/home-trust.jpg" alt="StockBar&#x27;s hover summary for TQQQ showing the after-hours price and &#x27;Updated 4s ago via Massive&#x27;" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Your data, your choice</span>
+      <h2>Free out of the box. Pro data when you want it.</h2>
+      <p class="lede">StockBar starts with free prices from Yahoo Finance. Already pay for market data? Plug it in and StockBar uses it.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card feature-on">
+        <span class="tag">Built in · default</span>
+        <h3>Yahoo Finance</h3>
+        <p>Works the moment you open the app. Stocks, futures, indices, crypto and currencies.</p>
+        <dl><dt>Cost</dt><dd>Free</dd><dt>Setup</dt><dd>None</dd><dt>Best for</dt><dd>Most people</dd></dl>
+      </div>
+      <div class="card">
+        <span class="tag">Optional</span>
+        <h3>Your API key</h3>
+        <p>Massive, Alpaca or Finnhub. Paste your key and get real-time quotes with bid and ask.</p>
+        <dl><dt>Cost</dt><dd>Your plan</dd><dt>Setup</dt><dd>One key</dd><dt>Best for</dt><dd>Active traders</dd></dl>
+      </div>
+      <div class="card">
+        <span class="tag live">Optional</span>
+        <h3>Your broker</h3>
+        <p>Interactive Brokers, straight from your account. Read only: StockBar watches, it never trades.</p>
+        <dl><dt>Cost</dt><dd>Your data subscription</dd><dt>Setup</dt><dd>A few minutes</dd><dt>Best for</dt><dd>IBKR customers</dd></dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head center">
+      <span class="eyebrow">Your menu bar, your way</span>
+      <h2>Show a lot. Or <em>almost nothing</em>.</h2>
+      <p class="lede">Pick what each ticker shows, in the order you want. A busy trading day and a calm long-term glance can look completely different.</p>
+    </div>
+    <div class="ba">
+      <span class="label">Just the essentials</span>
+      <div class="ba-row">
+        <div class="said">Symbol · Price · % change</div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="got"><span class="mbx"><span class="tk"><b>AAPL</b>227.48<span class="down">−0.67%</span></span><span class="tk"><b>NVDA</b>141.62<span class="up">+2.08%</span></span></span></div>
+      </div>
+      <span class="label">The day at a glance</span>
+      <div class="ba-row">
+        <div class="said">Day chart · Price · Arrow</div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="got"><span class="mbx"><span class="tk"><b>NQ</b><svg data-spark="11,0.06" data-color="#6bee8f"></svg>21,482.25<span class="up">▲</span></span><span class="tk"><b>ES</b><svg data-spark="3,0.04" data-color="#6bee8f"></svg>6,012.50<span class="up">▲</span></span></span></div>
+      </div>
+      <span class="label">Two lines, more room</span>
+      <div class="ba-row">
+        <div class="said">Two lines · Price on top, change below</div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="got"><span class="mbx"><span class="tk two"><b>TQQQ 51.10</b><span class="up">+0.63 +1.25%</span></span><span class="tk two"><b>BTC 68,240</b><span class="down">−627 −0.91%</span></span></span></div>
+      </div>
+      <span class="label">Quiet mode</span>
+      <div class="ba-row">
+        <div class="said">Nickname · % change · Monochrome</div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="got"><span class="mbx light"><span class="tk"><b>Nasdaq</b>+0.42%</span><span class="tk"><b>Gold</b>−0.18%</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Light on your Mac</span>
+        <h2>Always on. Never in the way.</h2>
+        <p class="lede">A ticker runs all day, so StockBar is built to do almost nothing while it waits.</p>
+        <ul class="checks">
+          <li><strong>Only what you can see.</strong> Menu bar tickers refresh fast. The rest of your list catches up the moment you open it.</li>
+          <li><strong>Rests when you do.</strong> Lock your screen, close the lid or lose Wi-Fi, and fetching stops until you're back.</li>
+          <li><strong>Slows down after the bell.</strong> When the market's closed it checks every 15 minutes, then wakes right at the open.</li>
+        </ul>
+        <p class="more-link"><a href="why-light/">Why we built it this way →</a></p>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="images/media/home-light.jpg" alt="StockBar&#x27;s About settings showing live memory use, request count and data downloaded" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Only in StockBar</span>
+      <h2>Small things that make a big difference.</h2>
+    </div>
+    <div class="grid g2">
+      <a class="card link" href="features/interactive-brokers/">
+        <span class="tag">Interactive Brokers</span>
+        <h3>Your IBKR data, no Gateway running.</h3>
+        <p>StockBar connects to your Interactive Brokers account directly. No Trader Workstation, no gateway app, no terminal window left open.</p>
+        <span class="more">How it works →</span>
+      </a>
+      <a class="card link" href="features/routing/">
+        <span class="tag live">Routing</span>
+        <h3>The best source for every ticker.</h3>
+        <p>Futures from your broker, stocks from your data plan, crypto from Yahoo. Set it per ticker or per kind of asset.</p>
+        <span class="more">How it works →</span>
+      </a>
+      <a class="card link" href="features/updated/">
+        <span class="tag warm">Freshness</span>
+        <h3>Every price shows its age.</h3>
+        <p>A small “4s” or “2m” next to the price tells you exactly how current it is. No more wondering.</p>
+        <span class="more">How it works →</span>
+      </a>
+      <a class="card link" href="features/apple-stocks/">
+        <span class="tag">Apple Stocks</span>
+        <h3>Your Apple Stocks list, already there.</h3>
+        <p>Import the watchlist you already keep in Apple Stocks. Add a ticker in Apple Stocks later and StockBar offers to add it too.</p>
+        <span class="more">How it works →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">For your day</span>
+      <h2>However you watch the market.</h2>
+    </div>
+    <div class="people">
+      <div class="person">
+        <div class="media-wrap"><figure class="media kind-photo " style="aspect-ratio:4 / 3"><img src="images/media/persona-day-trader.jpg" alt="A trader at a home desk with two monitors, glancing up at the top of a laptop screen" loading="lazy"></figure></div>
+        <div class="txt"><h3>Day traders</h3><p>Keep your positions and the Nasdaq in view while charts and orders live in other windows. A flash tells you something moved.</p></div>
+      </div>
+      <div class="person">
+        <div class="media-wrap"><figure class="media kind-photo " style="aspect-ratio:4 / 3"><img src="images/media/persona-futures.jpg" alt="A futures trader working early in the morning with a city view outside" loading="lazy"></figure></div>
+        <div class="txt"><h3>Futures traders</h3><p>Watch NQ and ES through the night session, on the front contract. Pre-market is right there before the coffee's ready.</p></div>
+      </div>
+      <div class="person">
+        <div class="media-wrap"><figure class="media kind-photo " style="aspect-ratio:4 / 3"><img src="images/media/persona-investor.jpg" alt="A retired investor reading at a kitchen table with a laptop open" loading="lazy"></figure></div>
+        <div class="txt"><h3>Long-term investors</h3><p>A quiet glance at the S&amp;P and a handful of holdings, in monochrome if you like. Enough to know. Not enough to fidget.</p></div>
+      </div>
+      <div class="person">
+        <div class="media-wrap"><figure class="media kind-photo " style="aspect-ratio:4 / 3"><img src="images/media/persona-developer.jpg" alt="A developer coding on a laptop in a café" loading="lazy"></figure></div>
+        <div class="txt"><h3>Developers</h3><p>Check your stock grant without leaving Xcode or opening a browser tab. It stays out of the way of your builds.</p></div>
+      </div>
+      <div class="person">
+        <div class="media-wrap"><figure class="media kind-photo " style="aspect-ratio:4 / 3"><img src="images/media/persona-ibkr.jpg" alt="An active investor reviewing statements at a home office desk" loading="lazy"></figure></div>
+        <div class="txt"><h3>Interactive Brokers customers</h3><p>See the real-time data you already pay IBKR for, right in your menu bar. No Trader Workstation, no gateway left running.</p></div>
+      </div>
+      <div class="person">
+        <div class="media-wrap"><figure class="media kind-photo " style="aspect-ratio:4 / 3"><img src="images/media/persona-apple-stocks.jpg" alt="Someone checking an iPhone next to a MacBook on a sofa" loading="lazy"></figure></div>
+        <div class="txt"><h3>Apple Stocks fans</h3><p>Keep your list in Apple Stocks on your iPhone. StockBar picks up what you add and puts the ones you pin in your menu bar.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">How we stack up</span>
+      <h2>Made for the menu bar.</h2>
+      <p class="lede">There are good ways to follow the market on a Mac. Here's how StockBar compares with the ones people ask about most.</p>
+    </div>
+    <div class="table-scroll">
+  <table class="cmp">
+    <thead>
+      <tr><th scope="col"></th><th scope="col" class="us">StockBar</th><th scope="col"><a href="compare/apple-stocks/">Apple Stocks</a></th><th scope="col"><a href="compare/stockdock/">StockDock</a></th><th scope="col"><a href="compare/tickerbar/">TickerBar</a></th><th scope="col"><a href="compare/uptick/">Uptick</a></th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Price</th><td class="us"><span class="yes">Free</span></td><td>Free<small>Built into macOS</small></td><td>Free</td><td>Free</td><td>Free for 3 symbols<small>Pro $2.99/month or $19.99/year</small></td></tr>
+      <tr><th scope="row">Prices in the menu bar</th><td class="us"><span class="yes">Yes</span><small>Any number, side by side</small></td><td><span class="no">No</span><small>App window and widgets (reading)</small></td><td><span class="yes">Yes</span><small>Portfolio, best and worst, or rotating</small></td><td><span class="yes">Yes</span><small>One at a time</small></td><td><span class="yes">Yes</span><small>Rotating, up to 100 in Pro</small></td></tr>
+      <tr><th scope="row">Pre-market and after hours</th><td class="us"><span class="yes">Yes</span><small>Kept overnight</small></td><td><span class="part">Partly</span><small>Pre-market since macOS 15.2</small></td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td><td>—</td></tr>
+      <tr><th scope="row">Shows how fresh each price is</th><td class="us"><span class="yes">Yes</span><small>Time since update, and the source</small></td><td>—</td><td>—</td><td><span class="part">Partly</span><small>Last update time (reading)</small></td><td>—</td></tr>
+      <tr><th scope="row">Your own data key or broker</th><td class="us"><span class="yes">Yes</span><small>Massive, Alpaca, Finnhub or Interactive Brokers</small></td><td><span class="no">No</span><small>(reading)</small></td><td><span class="no">No</span><small>Yahoo, no keys</small></td><td>—</td><td>—</td></tr>
+      <tr><th scope="row">Apple Stocks import</th><td class="us"><span class="yes">Yes</span><small>And keeps it in sync</small></td><td>—<small>It's the source</small></td><td>—</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table>
+</div>
+
+    <div class="btn-row center-row">
+      <a class="btn btn-ghost" href="compare/">See the full comparison</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="">
+        <img src="images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="features/menu-bar/">Menu bar tickers</a>
+        <a href="features/styles/">Display styles</a>
+        <a href="features/colors/">Colors</a>
+        <a href="features/updated/">Freshness</a>
+        <a href="features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="features/hover/">Hover summary</a>
+        <a href="features/watchlist/">Watchlist</a>
+        <a href="features/charts/">Charts</a>
+        <a href="features/apple-stocks/">Apple Stocks sync</a>
+        <a href="features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="features/data-sources/">Data sources</a>
+        <a href="features/routing/">A source per ticker</a>
+        <a href="features/interactive-brokers/">Interactive Brokers</a>
+        <a href="features/efficiency/">Light on your Mac</a>
+        <a href="features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="features/">All features</a>
+        <a href="why-light/">Lean</a>
+        <a href="compare/">Compare</a>
+        <a href="#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="download.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

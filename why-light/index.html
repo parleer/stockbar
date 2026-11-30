@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean · StockBar</title>
+<meta name="description" content="StockBar runs all day, so it&#x27;s built to do almost nothing while it waits. It refreshes only what you can see, rests when you step away, and sends nothing to us.">
+<link rel="icon" href="../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">
+      <img src="../images/icon.png" alt="" width="28" height="28">
+      <span>StockBar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../features/">Features</a>
+      <a href="../why-light/" aria-current="page">Lean</a>
+      <a href="../compare/">Compare</a>
+    </nav>
+    <a class="btn btn-sm" href="../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <span class="eyebrow">Lean</span>
+    <h1>On all day. Light on resources.</h1>
+    <p class="lede">A ticker is the one app you never quit. So we built StockBar to cost your Mac as close to nothing as we could: small requests, no wasted work, and a full stop the moment you step away.</p>
+    <span class="speed-note">● About 240 bytes per ticker per refresh</span>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="grid g3">
+      <div class="card">
+        <span class="tag live">Lighter</span>
+        <h3>Easy on your battery.</h3>
+        <p>StockBar wakes only when a price is due, fetches everything due in one request, and goes back to sleep. In Low Power Mode it refreshes half as often.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Smaller</span>
+        <h3>Gentle on your network.</h3>
+        <p>A refresh is a few hundred bytes per ticker. Charts load once, then grow from live prices instead of downloading again.</p>
+      </div>
+      <div class="card">
+        <span class="tag warm">Yours</span>
+        <h3>Nothing comes to us.</h3>
+        <p>No account, no analytics, no tracking. Price requests go straight from your Mac to the data source you chose.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Doing less, on purpose</span>
+        <h2>It only works when you can see it.</h2>
+        <p class="lede">Most of the day, nobody is looking at most of your watchlist. StockBar knows that, and acts on it.</p>
+        <ul class="checks">
+          <li><strong>Menu bar first.</strong> Pinned tickers refresh at full speed. The rest of your list refreshes every 5 minutes and catches up the moment you open it.</li>
+          <li><strong>Away means off.</strong> Display asleep, screen locked, Mac asleep, another user signed in or no network: fetching stops until you're back.</li>
+          <li><strong>Slow when the market's shut.</strong> With nothing trading, it checks every 15 minutes instead of every 15 seconds, and wakes right at the next open.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-icon " style="aspect-ratio:16 / 10"><img src="../images/media/why-light-timeline.jpg" alt="A diagram of one day: StockBar refreshes during market hours, slows when the market closes, and stops while the screen is locked" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">A short, complete list</span>
+        <h2>Exactly where your data goes.</h2>
+        <p class="lede">Here is everything StockBar sends or stores, and where.</p>
+        <ul class="checks">
+          <li><strong>Ticker symbols</strong> go to the data source you chose (Yahoo Finance unless you pick another), to get their prices.</li>
+          <li><strong>Your API keys and broker keys</strong> stay in the macOS Keychain on your Mac, and go only to the service they belong to.</li>
+          <li><strong>Your watchlist, settings and chart history</strong> stay on your Mac.</li>
+          <li><strong>Your Apple Stocks list</strong> is read on your Mac, and only when you ask.</li>
+          <li><strong>Once a day</strong>, StockBar asks GitHub for the latest version number. Switch it off in Settings → Updates.</li>
+        </ul>
+        <p class="more-link">If it's not on this list, it doesn't happen.</p>
+      </div>
+      <div class="media-wrap"><figure class="media kind-icon " style="aspect-ratio:4 / 3"><img src="../images/media/why-light-dataflow.jpg" alt="A diagram showing a Mac connected only to a chosen data source and, once a day, to GitHub for an update check" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow center">
+    <span class="eyebrow">What we receive</span>
+    <h2>Nothing. Really.</h2>
+    <p class="lede">There's no account to make, so there's nothing to know you by. StockBar has no analytics, no crash reporting and no ads. We don't run a server for it to talk to.</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="grid g2">
+      <div class="card">
+        <span class="tag">Native</span>
+        <h3>Small, and made for the Mac.</h3>
+        <p>StockBar is written in Swift with Apple's own tools. The download is under 2 MB. The menu bar is one view that redraws only when a number changes.</p>
+      </div>
+      <div class="card">
+        <span class="tag live">Your call</span>
+        <h3>Never installs anything by itself.</h3>
+        <p>When a new version is out, StockBar tells you. You download it when you want to. Every release is signed and notarized by Apple.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Will it drain my battery?</summary><p>No. StockBar wakes only when a price is due, does all of its fetching in one small request, and goes back to sleep. It stops entirely while your screen is locked or your Mac is asleep, and slows down in Low Power Mode.</p></details>
+      <details><summary>Can I see what it's doing?</summary><p>Yes. Settings → About shows StockBar's memory use, how many requests it has made and how much data it has downloaded since launch, live.</p></details>
+      <details><summary>Where are my API keys kept?</summary><p>In the macOS Keychain on your Mac, the same place your passwords live. StockBar sends each key only to the service it belongs to.</p></details>
+      <details><summary>Can my company check what it does?</summary><p>Yes. StockBar talks only to the data source you picked and, once a day, to GitHub for a version check. Any network monitor will show exactly that. It's signed with our Developer ID and notarized by Apple.</p></details>
+      <details><summary>Does it keep running when I quit?</summary><p>No. Quit StockBar from the right-click menu and it's gone. Turn on “Launch StockBar at login” if you want it back every morning.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Take your eyes off the chart.</h2>
+    <p class="lede">Free for the Mac. No account, no key, nothing to set up. Your first price shows up a second after you open it.</p>
+    <a class="btn btn-lg" id="download" href="#" data-fallback="https://github.com/parleer/stockbar/releases/latest">Download StockBar for Mac</a>
+    <p class="meta" id="meta">macOS 14 Sonoma or later · Apple silicon</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../">
+        <img src="../images/icon.png" alt="" width="28" height="28">
+        <span>StockBar</span>
+      </a>
+      <p>The prices you care about, right in your Mac's menu bar. Free, and so light you'll forget it's running.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Glance</h4>
+        <a href="../features/menu-bar/">Menu bar tickers</a>
+        <a href="../features/styles/">Display styles</a>
+        <a href="../features/colors/">Colors</a>
+        <a href="../features/updated/">Freshness</a>
+        <a href="../features/extended-hours/">After hours</a>
+      </div>
+      <div>
+        <h4>Look closer</h4>
+        <a href="../features/hover/">Hover summary</a>
+        <a href="../features/watchlist/">Watchlist</a>
+        <a href="../features/charts/">Charts</a>
+        <a href="../features/apple-stocks/">Apple Stocks sync</a>
+        <a href="../features/symbols/">Futures, crypto &amp; more</a>
+      </div>
+      <div>
+        <h4>Your data</h4>
+        <a href="../features/data-sources/">Data sources</a>
+        <a href="../features/routing/">A source per ticker</a>
+        <a href="../features/interactive-brokers/">Interactive Brokers</a>
+        <a href="../features/efficiency/">Light on your Mac</a>
+        <a href="../features/updates/">Updates</a>
+      </div>
+      <div>
+        <h4>StockBar</h4>
+        <a href="../features/">All features</a>
+        <a href="../why-light/">Lean</a>
+        <a href="../compare/">Compare</a>
+        <a href="../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 14 Sonoma or later on Apple silicon. Signed and notarized by Apple. Market data from the source you choose; prices are for information, not trading advice.</p>
+  </div>
+</footer>
+
+
+<script src="../download.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>
